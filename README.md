@@ -1,6 +1,6 @@
 # Computer Networks Lab (CS25407402)
 
-**Palle Abhiram Reddy** · 25MVCSER0421 · CSE-E · II-II
+**Palle Abhiram Reddy** · 25MVCSER0421 · Section A · II-II
 Malla Reddy Technical Campus — Department of Computer Science & Engineering
 
 | Program | Topic |
